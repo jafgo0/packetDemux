@@ -1,0 +1,12 @@
+# Vivado-specifika filer som Git ska ignorera
+*.jou
+*.log
+*.str
+*.dmp
+*.zip
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
